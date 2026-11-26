@@ -10,9 +10,9 @@ function zmena() {
     
 
     if (znamka > 2) {
-        document.getElementById("img").src = "https://th.bing.com/th/id/OIP.6RcnW-Qb_jvGWrV3xkd6OAHaHa?w=201&h=201&c=7&r=0&o=7&pid=1.7&rm=3";
+        document.getElementById("img").src = "https://tse4.mm.bing.net/th/id/OIP.rB5HHA0duwsk0W02jEs5PgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3";
     } else {
-        document.getElementById("img").src = "https://th.bing.com/th/id/OIP.5TEejgnFmxE59jWvqe-PYwHaHa?w=216&h=216&c=7&r=0&o=7&pid=1.7&rm=3";
+        document.getElementById("img").src = "https://media.forgecdn.net/avatars/thumbnails/1921/545/256/256/639197236364553362.png";
     }
 }
 

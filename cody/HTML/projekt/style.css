@@ -1,0 +1,41 @@
+body {
+    background-color: aliceblue;
+    padding: 15px;
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: powderblue;
+    padding: 10px;
+    text-align: center;
+    border-radius: 15px;
+    color: darkslategray;
+}
+
+.header-a {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.a {
+    background-color: powderblue;
+}
+
+.b {
+    background-color: lightskyblue;
+}
+
+.c {
+    background-color: cadetblue;
+}
+
+.d {
+    background-color: steelblue;
+}
+
+/* .wrapper {
+    width: 0%;
+    height: max-content;
+    background-color: white;
+} */
