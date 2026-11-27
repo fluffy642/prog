@@ -1,21 +1,50 @@
 body {
     background-color: aliceblue;
-    padding: 15px;
-    margin: 0px;
+    margin: 25px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 header {
     background-color: powderblue;
-    padding: 10px;
+    padding: 25px;
     text-align: center;
-    border-radius: 15px;
-    color: darkslategray;
+    border-radius: 20px;
+    color: steelblue;
+}
+
+h1 {
+    font-size: 50px;
+    letter-spacing: 10px;
+    margin: 0 0 45px 0;
+}
+
+.header-box {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
 }
 
 .header-a {
-    display: flex;
-    justify-content: space-evenly;
+    background-color: steelblue;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 25px;
+    width: 200px;
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.header-a:hover {
+    background-color: aliceblue;
+    color: steelblue;
+    text-decoration: underline;
+    width: 280px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    color: lightskyblue;
 }
 
 .a {
@@ -34,8 +63,35 @@ header {
     background-color: steelblue;
 }
 
-/* .wrapper {
-    width: 0%;
-    height: max-content;
-    background-color: white;
-} */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background-color: cadetblue;
+    height: 40px;
+    width: 100%;
+    padding: 20px;
+    font-style: italic;
+}
+
+.footer-nav {
+    padding: 20px;
+    color: black;
+}
+
+.footer-nav:hover {
+    color: whitesmoke;
+}
+
+.logo {
+    width: 20px;
+    height: 20px;
+    margin: 10px 15px 5px 15px;
+}
+
+.logos {
+    margin-right: 40px;
+}
