@@ -46,16 +46,21 @@
 - zcat archiv.gz = rozbalit a vypsat obsah zip
 - apt update = obnovit nastaveni systemu
 - apt install ftp = instalovat ftp
-- ftp 127.0.0.5 = pripojit na server
-- ftp localhost = na localhost
-- systemctl status vsftpd = status konf souboru
-- sudo systemctl disable vsftpd = vypnout ftp, prestane bezet vsak po reboot PC
-- sudo systemctl enable vsftpd = zapnout, vsak kdyz nebezi tak zacne jenom po reboot
-- sudo systemctl start vsftpd = spustit
-- sudo systemctl stop vsftpd = stop
-- sudo systemctl restart vsftpd
-- sudo adduser ftptest = vytvorit usera "ftptest"
+  - ftp 127.0.0.5 = pripojit na server
+  - ftp localhost = na localhost
+  - systemctl status vsftpd = status konf souboru
+  - sudo systemctl disable vsftpd = vypnout ftp, prestane bezet vsak po reboot PC
+  - sudo systemctl enable vsftpd = zapnout, vsak kdyz nebezi tak zacne jenom po reboot
+  - sudo systemctl start vsftpd = spustit
+  - sudo systemctl stop vsftpd = stop
+  - sudo systemctl restart vsftpd
+  - sudo adduser ftptest = vytvorit usera "ftptest"
 - su - ftptest = switchuser
 - sudo apt install nginx
-- systemctl status nginx = overit status
-- wget localhost = overit status
+  - systemctl status nginx = overit status
+  - wget localhost = overit status
+- dig cichnovabrno.cz A = DNS zaznam lokalni adresy cichnovabrno.cz s IPv4
+- dig @8.8.8.8 cichnovabrno.cz A = DNS zaznam verejne dostupne adresy
+- dig @8.8.8.8 cichnovabrno.cz AAAA = s IPv6
+- dig @8.8.8.8 cichnovabrno.cz TXT = textove zaznamy
+- nslookup -type=AAAA cichnovabrno.cz = DNS zaznamy adresy s IPv6
