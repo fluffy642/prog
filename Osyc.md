@@ -60,7 +60,7 @@
   - systemctl status nginx = overit status
   - wget localhost = overit status
 - dig cichnovabrno.cz A = DNS zaznam lokalni adresy cichnovabrno.cz s IPv4
-- dig @8.8.8.8 cichnovabrno.cz A = DNS zaznam verejne dostupne adresy
-- dig @8.8.8.8 cichnovabrno.cz AAAA = s IPv6
-- dig @8.8.8.8 cichnovabrno.cz TXT = textove zaznamy
+  - dig @8.8.8.8 cichnovabrno.cz A = DNS zaznam verejne dostupne adresy
+  - dig @8.8.8.8 cichnovabrno.cz AAAA = s IPv6
+  - dig @8.8.8.8 cichnovabrno.cz TXT = textove zaznamy
 - nslookup -type=AAAA cichnovabrno.cz = DNS zaznamy adresy s IPv6
