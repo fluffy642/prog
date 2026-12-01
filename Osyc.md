@@ -47,8 +47,12 @@
 - apt update = obnovit nastaveni systemu
 - apt install ftp = instalovat ftp
 - ftp 127.0.0.5 = pripojit na server
+- ftp localhost = na localhost
 - systemctl status vsftpd = status konf souboru
 - sudo systemctl disable vsftpd = vypnout ftp, prestane bezet vsak po reboot PC
 - sudo systemctl enable vsftpd = zapnout, vsak kdyz nebezi tak zacne jenom po reboot
 - sudo systemctl start vsftpd = spustit
-
+- sudo systemctl stop vsftpd = stop
+- sudo systemctl restart vsftpd
+- sudo adduser ftptest = vytvorit usera "ftptest"
+- su - ftptest = switchuser
