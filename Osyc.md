@@ -56,3 +56,6 @@
 - sudo systemctl restart vsftpd
 - sudo adduser ftptest = vytvorit usera "ftptest"
 - su - ftptest = switchuser
+- sudo apt install nginx
+- systemctl status nginx = overit status
+- wget localhost = overit status
