@@ -47,6 +47,108 @@ h2 {
     color: lightskyblue;
 }
 
+h3 {
+    text-align: center;
+    padding: 0 0 15px 0;
+    color: steelblue;
+    border-bottom: 1px steelblue solid;
+    font-size: 20px;
+}
+
+h4 {
+    font-size: 24px;
+    color: steelblue;
+    text-align: center;
+}
+
+.main-info {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.main-info-img {
+    width: 350px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.main-info-img:hover {
+    width: 450px;
+    height: 280px;
+}
+
+.main-info-cena {
+    color: red;
+    font-style: italic;
+    font-size: 19px;
+}
+
+.vybrat-zemi {
+    text-align: center;
+}
+
+.vybrat-zemi-btn {
+    background-color: powderblue;
+    border-radius: 15px;
+    width: 300px;
+    height: 60px;
+    border: 0px solid white;
+}
+
+.vybrat-zemi-btn:hover {
+    background-color: lightskyblue;
+    width: 350px;
+    height: 80px;
+    color: white;
+}
+
+.vybrat-zemi-a {
+    font-size: 32px;
+    color: steelblue;
+    text-decoration: none;
+}
+
+.kamjet-block {
+    margin-bottom: 70px;
+}
+
+.kamjet-stat {
+    /* display: flex; */
+    text-align: center;
+    margin: 15px;
+    font-size: 24px;
+    color: steelblue;
+}
+
+.kamjet-cena {
+    text-align: center;
+    margin: 15px;
+    font-size: 20px;
+    color: red;
+}
+
+.kamjet-images {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.kamjet-vlajka {
+    width: 380px;
+    height: 220px;
+}
+
+.kamjet-img {
+    width: 300px;
+    height: 180px;
+    border-radius: 15px;
+}
+
+.kamjet-btn {
+    text-decoration: none;
+    color: black;
+}
+
 .a {
     background-color: powderblue;
 }
