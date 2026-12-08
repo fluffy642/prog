@@ -73,7 +73,7 @@
 
 - split
 
-- uniq -u data22.txt = vypsat pouze unikatni radky
+- uniq -u data22.txt = vypsat pouze unikatni radky (defaultni)
 - uniq -d data22.txt = vypsat pouze opakujici repeated radky
 
 - tr
@@ -81,10 +81,10 @@
 - nl data22.txt = vypsat ke kazdemu radku jeho cislo
 - nl -v5 data22.txt = zacit pocitat od 5 radku
 
-- rev data22.txt = v kazdem radku "otocit" pismena 
+- rev data22.txt = v kazdem radku vypsat pismena obracene
 - rev -0 data22.txt = navic jeste otocit samotne radky
 
-- shuf data22.txt = nahodne zobrazit poradi radku
+- shuf data22.txt = vypsat radky v nahodnem poradi
 - shuf -n10 data22.txt = jenom 10 nahodnych radku
 
 - pr -d data22.txt = vypsat soubor jako dokument pro tisk, "-d" udelat mezery mezi radky
