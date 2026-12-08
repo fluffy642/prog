@@ -64,3 +64,19 @@
   - dig @8.8.8.8 cichnovabrno.cz AAAA = s IPv6
   - dig @8.8.8.8 cichnovabrno.cz TXT = textove zaznamy
 - nslookup -type=AAAA cichnovabrno.cz = DNS zaznamy adresy s IPv6
+
+- sort -r data22.txt = reverse sort
+- sort -u data22.txt = normalni sort, ale jen unikatni radky
+
+- chmod 755 data22.txt = zmenit prava na soubor
+- chmod u-rwx data22.txt = "u" znamena vlastnik "-" znamena odebrat prava
+
+- split
+
+- uniq -u data22.txt = vypsat pouze unikatni radky
+- uniq -d data22.txt = vypsat pouze opakujici repeated radky
+
+- tr
+
+- nl data22.txt = vypsat ke kazdemu radku jeho cislo
+- nl -v5 data22.txt = zacit pocitat od 5 radku
