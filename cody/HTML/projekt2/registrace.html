@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cestovní portál</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>CESTOVNÍ PORTÁL</h1>
+        <nav class="header-box">
+            <a href="./index.html" class="header-a">Domů</a>
+            <a href="./kamjet.html" class="header-a">Kam jet</a>
+            <a href="./cenik.html" class="header-a">Ceník</a>
+            <a href="./onas.html" class="header-a">O nás</a>
+            <a href="./registrace.html" class="header-a">Registrace</a>
+        </nav>
+    </header>
+
+    <h2>Registrace</h2>
+
+    <form class="registrace-form"  onsubmit="return checkRegistration()">
+        <p>Jméno a příjmení: <input type="text" id="userName" placeholder="Jan Novák" required></p>
+        <p>E-mail: <input type="email"></p>
+        <p>Heslo: <input type="password"></p>
+        <p>Telefon: <input type="tel"></p>
+        <p>Datum narození: <input type="date"></p>
+        <p>Pohlaví:
+            <input type="radio" name="pohlavi"> Muž
+            <input type="radio" name="pohlavi"> Žena
+        </p>
+        <p>
+            Odkud vyrážíte?
+            <select name="mesto">
+                <option>Praha</option>
+                <option>Brno</option>
+                <option>Ostrava</option>
+                <option>Plzeň</option>
+                <option>Liberec</option>
+                <option>Olomouc</option>
+            </select>
+        </p>
+        <p><input type="checkbox" required>Souhlasím se zpracováním osobních údajů</p>
+        <button type="submit">Odeslat</button>
+    </form>
+
+    <footer>
+        <p>© 2026 Cestovní portál 
+            <br><br>info@cestujsnadno.cz</p>
+        <nav>
+            <a href="./index.html" class="footer-nav">Domů</a>
+            <a href="./kamjet.html" class="footer-nav">Kam jet</a>
+            <a href="./cenik.html" class="footer-nav">Ceník</a>
+            <a href="./onas.html" class="footer-nav">O nás</a>
+            <a href="./registrace.html" class="footer-nav">Registrace</a>
+        </nav>
+        <nav class="logos">
+            Více informací najdete zde: <br>
+            <a href="https://www.instagram.com/"><img src="./images/instagram.png" alt="instagram" class="logo"></a>
+            <a href="https://x.com/"><img src="./images/twitter.png" alt="twitter" class="logo"></a>
+        <a href="https://web.whatsapp.com/login/"><img src="./images/whatsapp.png" alt="whatsapp" class="logo"></a>
+        </nav>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
